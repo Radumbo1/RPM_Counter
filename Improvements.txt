@@ -1,0 +1,10 @@
+Hardware
+1. Add low pass filter for better motor control (causes fluctuations)
+	-1000 microF and with a 1k and 10k resistor.
+	-https://www.instructables.com/How-to-Control-a-MOSFET-With-Arduino-PWM/
+
+Software
+1. Interrupt approach is not suitable for higher RPM motors, as it sends the controller into a almost constant interrupt, need another approach.
+	-https://www.youtube.com/watch?v=u2uJMJWsfsg
+
+2.

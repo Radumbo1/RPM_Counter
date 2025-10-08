@@ -1,0 +1,16 @@
+Potentiometer : middle pin ->A0
+		left pin -> 5V
+		right pin -> GND
+
+MOSFET: Gate (left) -> Pin 3
+	Drain (middle) -> Negative side of Consumer ( - Motor)
+	Source (right) -> GND
+
+IR Sensor: Vin -> 5V
+	   GND -> GND
+	   D0 -> Pin 2
+
+LCD Screen: Vin -> 5V
+	    GND -> GND
+	    SDA -> A4 (check)
+	    SCL -> A5 (check)	
